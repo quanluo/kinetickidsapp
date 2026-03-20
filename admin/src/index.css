@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #fbfdf7;
+    --on-background: #191c19;
+    --surface: #fbfdf7;
+    --on-surface: #191c19;
+    --surface-variant: #dfe4d7;
+    --on-surface-variant: #43483f;
+    --surface-container-lowest: #ffffff;
+    --surface-container-low: #f5f8f1;
+    --surface-container: #eff2eb;
+    --surface-container-high: #e9ece5;
+    --surface-container-highest: #e3e6e0;
+    
+    --primary: #0a5c15;
+    --on-primary: #ffffff;
+    --primary-container: #9df3a8;
+    --on-primary-container: #002104;
+    --primary-hover: #084810;
+    
+    --secondary: #52634f;
+    --on-secondary: #ffffff;
+    --secondary-container: #d5e8ce;
+    --on-secondary-container: #111f0f;
+    
+    --tertiary: #386567;
+    --on-tertiary: #ffffff;
+    --tertiary-container: #bcebee;
+    --on-tertiary-container: #002021;
+    
+    --error: #ba1a1a;
+    --on-error: #ffffff;
+    --error-container: #ffdad6;
+    --on-error-container: #410002;
+    
+    --outline: #73796e;
+    --outline-variant: #c3c8bc;
+  }
+
+  .dark {
+    --background: #191c19;
+    --on-background: #e1e3de;
+    --surface: #191c19;
+    --on-surface: #e1e3de;
+    --surface-variant: #43483f;
+    --on-surface-variant: #c3c8bc;
+    --surface-container-lowest: #0e110e;
+    --surface-container-low: #191c19;
+    --surface-container: #1d201c;
+    --surface-container-high: #272b27;
+    --surface-container-highest: #323631;
+    
+    --primary: #82d68e;
+    --on-primary: #00390a;
+    --primary-container: #005312;
+    --on-primary-container: #9df3a8;
+    --primary-hover: #6bc277;
+    
+    --secondary: #b9ccb3;
+    --on-secondary: #253423;
+    --secondary-container: #3b4b38;
+    --on-secondary-container: #d5e8ce;
+    
+    --tertiary: #a0cfd1;
+    --on-tertiary: #003739;
+    --tertiary-container: #1e4d50;
+    --on-tertiary-container: #bcebee;
+    
+    --error: #ffb4ab;
+    --on-error: #690005;
+    --error-container: #93000a;
+    --on-error-container: #ffdad6;
+    
+    --outline: #8c9388;
+    --outline-variant: #43483f;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-outline-variant;
+  }
+  body {
+    @apply bg-background text-on-background antialiased font-sans;
+  }
+}
